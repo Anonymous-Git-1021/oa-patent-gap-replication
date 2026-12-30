@@ -1,0 +1,20 @@
+N 81,815 (expected 81,815) | patent-cited 4,796 (expected 4,796)
+         oa   c5
+kept            
+False  44.8  6.5
+True   17.8  4.3
+bootstrap 50
+bootstrap 100
+bootstrap 150
+bootstrap 200
+bootstrap 250
+bootstrap 300
+bootstrap 350
+bootstrap 400
+bootstrap 450
+bootstrap 500
+Year FE: kept 2.07 | excluded 3.56 | diff -1.49 [-2.96, 0.21]
++ Citations, references: kept 0.51 | excluded -0.02 | diff 0.53 [-0.73, 2.15]
++ Citation bins: kept 1.19 | excluded 0.62 | diff 0.57 [-0.61, 2.01]
++ Bins, type, citations, references: kept 1.88 | excluded 0.89 | diff 0.99 [-0.23, 2.55]
+Journal FE + citations, references: kept 2.12 | excluded 0.42 | diff 1.70 [-0.87, 4.35]

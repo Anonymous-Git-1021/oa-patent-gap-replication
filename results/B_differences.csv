@@ -1,0 +1,11 @@
+contrast,spec,diff_pp,lo,hi
+title_lexicon - keyword,Year FE,-1.2906446335639354,-2.5886950400598794,0.07792797357320225
+title_lexicon - keyword,"+ Citations, references",0.3892375922871368,-0.6319486764709581,1.7353327064119612
+title_lexicon - keyword,+ Citation bins,0.513625156881856,-0.4976459233546895,1.7094062704378068
+title_lexicon - keyword,"+ Bins, type, citations, references",0.7774170340027595,-0.19143721628601362,2.0631639827528327
+title_lexicon - keyword,"Journal FE + citations, references",1.4695664474906835,-0.6951962222975402,3.725374391535331
+title_abstract_lexicon - keyword,Year FE,-1.8721451265521287,-2.7521321286400418,-0.9222705886268501
+title_abstract_lexicon - keyword,"+ Citations, references",-1.2493883493719427,-1.9836071728180458,-0.3705438778492322
+title_abstract_lexicon - keyword,+ Citation bins,-1.13863480683742,-1.9184748782484478,-0.27360326425820675
+title_abstract_lexicon - keyword,"+ Bins, type, citations, references",-1.087199154162704,-1.8853194594139842,-0.20936201599004076
+title_abstract_lexicon - keyword,"Journal FE + citations, references",-0.09075970799135025,-1.235280179078728,1.24964375864306

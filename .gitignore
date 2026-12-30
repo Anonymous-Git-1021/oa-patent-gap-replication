@@ -1,0 +1,4 @@
+data_R1/
+*.parquet
+*.csv.gz
+__pycache__/

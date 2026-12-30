@@ -1,0 +1,14 @@
+definition,papers,cited
+keyword (all),81815,4796
+"title, 1+ term",24713,1063
+"title, 2+ terms",3695,141
+"title+abstract, 1+ term",43525,2024
+"title+abstract, 2+ terms",18808,876
+"title+abstract, 3+ terms",7728,391
+transport journals,16348,720
+title rule without road,16524,512
+title rule without rail,21793,955
+title rule without air,24497,1053
+title rule without water,23909,1042
+title rule without logistics,23182,1052
+title rule without general,16451,783
